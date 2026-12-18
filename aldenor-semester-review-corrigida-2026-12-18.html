@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Semester Review – Aldenor Neto</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;700&display=swap">
+<style>
+:root{--cor-principal:#27866A;--cor-destaque:#F28B45;--cor-apoio:#B9A5DC;--fundo-verde:#DDF3E8;--fundo-azul:#DCEAF2;--texto:#24463D;--fonte-marca:'Cormorant Garamond',Georgia,serif;--fonte-funcional:'DM Sans',Arial,sans-serif;
+--card:#fff;--ink:#24463D;--soft:#DCEAF2;--soft2:#DDF3E8;--muted:#5d7a71;--line:#c3d8d0;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--card:#1b332d;--ink:#e6f4ee;--soft:#234239;--soft2:#1f3a32;--muted:#a9c4ba;--line:#2f5146;color-scheme:dark}}
+:root[data-theme="dark"]{--card:#1b332d;--ink:#e6f4ee;--soft:#234239;--soft2:#1f3a32;--muted:#a9c4ba;--line:#2f5146;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{--c:#27866A;--d:#24463D;display:flex;flex-direction:column;background:linear-gradient(135deg,var(--c),var(--d));color:var(--ink);font:16px/1.5 var(--fonte-funcional);transition:background .4s}
+main{flex:1;display:flex;align-items:center;justify-content:center;padding:16px;min-height:0}
+.slide{display:none;width:100%;max-width:980px;max-height:100%;overflow:auto;background:var(--card);border-radius:26px;box-shadow:0 24px 60px rgba(0,0,0,.28)}
+.slide.on{display:block;animation:in .35s ease}
+@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:16px 26px}
+.tag{font-weight:700;letter-spacing:.06em;font-size:.78rem;text-transform:uppercase}
+.pill{background:rgba(255,255,255,.28);border-radius:999px;padding:3px 12px;font-size:.8rem;font-weight:700}
+.body{padding:22px 26px 26px}
+h1,h2{font-family:var(--fonte-marca);font-weight:700;line-height:1.05;margin:0 0 6px}
+h1{font-size:clamp(2.4rem,7vw,4rem)}
+h2{font-size:clamp(1.9rem,5vw,2.8rem)}
+.use{color:var(--muted);margin:0 0 16px}
+.logo{display:inline-block;border:2px dashed var(--cor-apoio);border-radius:12px;padding:6px 16px;font-size:.8rem;color:var(--muted);margin-bottom:14px}
+.box{background:var(--soft2);border-radius:14px;padding:12px 16px;margin-bottom:14px}
+.bank{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.bank span{background:var(--cor-apoio);color:#24463D;border-radius:999px;padding:3px 13px;font-weight:700;font-size:.9rem}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:16px}
+.tile{border:0;text-align:left;font:inherit;border-radius:16px;padding:14px 16px;cursor:pointer;font-weight:700;background:linear-gradient(135deg,var(--c),var(--d));color:var(--t)}
+.tile small{display:block;font-weight:500;opacity:.9}
+ol{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+li{display:flex;gap:10px;align-items:flex-start;background:var(--soft);border-radius:14px;padding:10px 14px;font-size:1.06rem;line-height:2}
+li.w{line-height:1.5}
+li>div{flex:1;min-width:0}
+.n{flex:none;width:28px;height:28px;margin-top:2px;border-radius:50%;background:var(--cor-principal);color:#fff;font-size:.85rem;font-weight:700;display:grid;place-items:center}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:10px;padding:2px 10px;max-width:100%}
+input{text-align:center}
+textarea{width:100%;display:block;margin-top:6px;padding:8px 10px;resize:vertical}
+select{margin:0 4px}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--cor-principal)}
+.ok{border-color:var(--cor-principal)!important;background:rgba(39,134,106,.16)!important}
+.bad{border-color:var(--cor-destaque)!important;background:rgba(242,139,69,.2)!important}
+.h{font-size:.8rem;color:var(--muted);background:var(--card);border-radius:999px;padding:1px 9px}
+.a{color:var(--cor-principal);font-weight:700;font-size:.9rem}
+details{margin-top:6px;line-height:1.5}
+summary{cursor:pointer;color:var(--cor-principal);font-weight:700;font-size:.92rem}
+details p{background:var(--soft2);border-radius:10px;padding:8px 12px;margin:6px 0 0}
+.act{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.act button,.qb button{font:inherit;font-weight:700;border-radius:12px;padding:9px 18px;border:2px solid var(--cor-principal);background:var(--cor-principal);color:#fff;cursor:pointer}
+.act button.s,.qb button.s{background:transparent;color:var(--cor-principal)}
+.sc{font-weight:700}
+.ib{display:inline-flex;gap:6px;margin-left:6px;vertical-align:middle}.ic{font:inherit;font-size:.78rem;font-weight:700;border-radius:8px;padding:2px 10px;border:2px solid var(--cor-principal);background:var(--cor-principal);color:#fff;cursor:pointer;line-height:1.5}.ic.s{background:transparent;color:var(--cor-principal)}
+table{border-collapse:collapse;width:100%;margin-bottom:14px;font-size:.98rem}
+th{background:var(--cor-principal);color:#fff;padding:8px;text-align:left}
+td{padding:8px;border-bottom:1px solid var(--line);background:var(--soft2)}
+.qc{font-family:var(--fonte-marca);font-weight:600;font-size:clamp(1.5rem,4vw,2.2rem);line-height:1.2;background:var(--soft);border-radius:18px;padding:26px;min-height:150px;display:grid;align-items:center}
+.qb{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
+.tm{font-weight:700;font-size:1.4rem;min-width:3.2ch;color:var(--cor-destaque)}
+.ck{display:grid;gap:6px;margin-top:14px}
+.ck label{background:var(--soft2);border-radius:10px;padding:6px 12px}
+footer{padding:4px 16px 16px;color:#fff}
+.bar{height:5px;background:rgba(255,255,255,.3);border-radius:9px;overflow:hidden;margin:0 auto 10px;max-width:980px}
+.bar i{display:block;height:100%;background:#fff;width:0;transition:width .3s}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:8px;max-width:980px;margin:0 auto;font-size:.88rem;text-align:center}
+.nav button{font:inherit;font-weight:700;color:#fff;background:rgba(0,0,0,.22);border:1px solid rgba(255,255,255,.55);border-radius:12px;padding:9px 18px;cursor:pointer}
+.nav button:disabled{opacity:.35;cursor:default}
+@media (max-width:560px){.top,.body{padding-left:16px;padding-right:16px}li{font-size:1rem}}
+</style>
+</head>
+<body>
+<main><div id="app" style="width:100%;display:flex;justify-content:center"></div></main>
+<footer><div class="bar"><i id="pg"></i></div><div class="nav"><button id="pv">← Back</button><span id="ct"></span><button id="nx">Next →</button></div></footer>
+<script>
+var P=[["Vocabulary in Context","Words from the semester","#27866A","#24463D","#fff","01"],["Grammar Review","Quantifiers · Passive · Advice","#27866A","#B9A5DC","#fff","02"],["Professional Communication","Polite and clear at work","#F28B45","#B9A5DC","#24463D","03"],["Business Situations","Problems, solutions, benefits","#B9A5DC","#27866A","#24463D","04"],["Describing Data and Trends","Interpret the figures","#F28B45","#27866A","#24463D","05"],["Professional Presentation","A 2–3 minute talk","#27866A","#F28B45","#fff","06"],["Final Speaking Challenge","Answer spontaneously","#B9A5DC","#F28B45","#24463D","07"],["Tech at Work","Vocabulary and communication","#B9A5DC","#24463D","#24463D","08"],["The Business Challenge","Final integrated task","#24463D","#F28B45","#fff","★"]];
+var S=[{p:-1}],done={},app=document.getElementById("app"),cur=0;
+function add(p,t,i,k,it,x,y){S.push({p:p,t:t,i:i,k:k,it:it,x:x||"",y:y||""})}
+function bank(w){return '<div class="bank">'+w.split(" ").map(function(x){return "<span>"+x.replace(/_/g," ")+"</span>"}).join("")+"</div>"}
+function tmr(s){return '<span class="tm" data-s="'+s+'">'+Math.floor(s/60)+":"+("0"+s%60).slice(-2)+'</span><button class="s" onclick="tm(this)">Start</button>'}
+var VB="feedback loan networking priority complaint competitor mentor connection backup teamwork invoice deadline";
+add(0,"Complete the sentences","Choose the right word from the box. Part A.","f",[["My ___ gives me advice about my career.","mentor"],["We must finish the report before the ___ on Friday.","deadline"],["Good ___ helps our team reach goals together.","teamwork"],["A customer sent a ___ about the late delivery.","complaint"],["Always save a ___ of your files in case the computer crashes.","backup"],["My manager gave me useful ___ on my presentation.","feedback"]],bank(VB));
+add(0,"Complete the sentences","Part B. Use the remaining words.","f",[["___ events are a great way to meet new professional contacts.","networking"],["Please send the ___ so we can pay for the service.","invoice"],["Our main ___ just lowered its prices.","competitor"],["The bank gave the company a ___ to buy new equipment.","loan"],["Finishing the client proposal is our top ___ this week.","priority"],["We lost our internet ___ during the video call.","connection"]],bank(VB));
+add(0,"Choose the correct option","Use what you learned this semester.","s",[["A “paperless” office…",["has no employees","uses almost no printed documents","has no computers"],1],["“Word-of-mouth” marketing means…",["paid TV advertising","mass emails","customers recommend a product to others"],2],["A “user-friendly” app is…",["very expensive","easy to use","only for experts"],1],["The “right to disconnect” is the right to…",["ignore work messages after hours","work extra hours","change jobs"],0],["To “prioritize” tasks means to…",["cancel all of them","delegate everything","decide which are most important"],2],["A “misunderstanding” is…",["a type of contract","when people don’t understand each other correctly","a bank account"],1]]);
+add(1,"Quantifiers","Complete with an expression from the box.","f",[["How ___ employees work in your company?","many"],["We have very ___ time, so please hurry.","little"],["Could I have ___ more information about the price?","a little"],["There isn’t ___ traffic at this hour.","much"],["Very ___ people answered the survey, so the results are weak.","few"],["I need ___ minutes to finish this email.","a few"],["She has ___ experience in sales. She has worked there for 15 years.","a lot of;lots of"],["There are ___ complaints this month. Customers are happy.","hardly any;few"]],bank("much many a_few a_little few little a_lot_of hardly_any"));
+add(1,"Passive voice – complete","Write the verb in the passive.","f",[["The report ___ every Friday.","is sent","send"],["The meeting ___ yesterday.","was rescheduled","reschedule"],["A new website ___ next month.","will be created;’ll be created;'ll be created","create"],["Your request ___ right now.","is being processed","process"],["All documents ___ digitally.","are stored","store"],["The invoices ___ tomorrow.","will be sent;’ll be sent;'ll be sent","send"]]);
+add(1,"Passive voice – rewrite","Rewrite each sentence in the passive. Then compare with the suggested answer.","w",[["The company will launch a new app next month.","A new app will be launched by the company next month."],["The IT team updates the software every week.","The software is updated by the IT team every week."],["The manager approved the budget yesterday.","The budget was approved by the manager yesterday."],["Our assistant sends the invoices on Mondays.","The invoices are sent by our assistant on Mondays."]]);
+var AD=["should","shouldn’t","could","If","would"];
+add(1,"Giving advice","Choose the option that completes the sentence.","s",[["You look tired. You ___ go home early.",AD,0],["___ I were you, I would talk to your manager.",AD,3],["You ___ send personal messages during meetings.",AD,1],["You ___ ask a colleague for help. That’s one option.",AD,2],["You ___ check the invoice before sending it.",AD,0],["If I were you, I ___ apologise to the client.",AD,4]]);
+add(2,"What is the most professional answer?","Choose the best option for each situation.","s",[["You can’t attend a 3 p.m. meeting.",["No. 3 p.m. is bad.","I’m afraid I can’t make it at 3. Could we schedule this for 4?","Change the time."],1],["A colleague stayed late to help you.",["I really appreciate your help.","Thanks, bye.","Whatever."],0],["You need to ask a busy coworker a question.",["Hey, answer me now.","Listen to me.","Sorry to bother you, but do you have a minute?"],2],["Your delivery is late and the client is upset.",["It’s not my problem.","I apologise for the inconvenience. I’ll fix it today.","Just wait."],1],["A client asks something you can’t answer yet.",["I’ll get back to you with the answer by tomorrow.","I don’t know.","Ask someone else."],0]]);
+add(2,"Write the message","Write 2–3 polite sentences. Then see an example.","w",[["Complaint: write to a supplier about a late order.","Sorry to bother you, but our order has not arrived yet. It was due on Monday. Could you tell us when we will receive it? Thank you for your help."],["Apology: write to a client about a delayed report.","I apologise for the delay with your report. We had a technical problem, but it is solved now. You will receive it tomorrow at 10 a.m."],["Video call: the connection is bad and you didn’t hear.","I’m afraid the connection is bad. Could you repeat that, please? Maybe I should turn off my camera."]]);
+add(3,"You are the analyst","For each case: problem → solution → benefit. Use: I believe… · One possible solution would be… · This would help because…","w",[["Case A: Sales are falling and customers say the website is slow.","I believe the main problem is the slow website. One possible solution would be to hire a developer to improve it. This would help because customers would buy more."],["Case B: Two departments never share information.","The departments don’t communicate. I would recommend a weekly meeting and a shared online platform. This would help because teams could avoid mistakes."],["Case C: Employees work late and feel exhausted.","Employees are tired because they work late. Companies should respect the right to disconnect. This would improve satisfaction and productivity."]]);
+add(4,"Read the data","Complete the sentences with trend language.","f",[["Sales ___ significantly, from 1,000 to 1,400.","increased;rose;grew"],["Customer complaints ___ by half.","decreased;fell;dropped"],["Online customers ___ from 500 to 900.","rose;increased;grew"],["Operating costs experienced a ___ increase.","slight;small"],["The figures ___ a positive trend.","show;indicate"],["This may ___ that the new strategy is working.","indicate"]],'<table><tr><th>Indicator</th><th>1st semester</th><th>2nd semester</th></tr><tr><td>Sales</td><td>1,000</td><td>1,400</td></tr><tr><td>Customer complaints</td><td>80</td><td>40</td></tr><tr><td>Online customers</td><td>500</td><td>900</td></tr><tr><td>Operating costs</td><td>300</td><td>350</td></tr></table>');
+add(4,"Interpret the figures","Write 3–4 sentences about the previous table. Use: rose · decreased by half · a slight increase · this may indicate that…","w",[["Describe what the figures suggest.","The figures show a positive trend. Sales rose significantly and online customers increased by 80%. Complaints decreased by half, but costs experienced a slight increase. This may indicate that the new online strategy is working."]]);
+var PH=["Introduction","Developing ideas","Recommendations","Conclusion"];
+add(5,"Organise your presentation","In which part of a presentation does each expression appear?","s",[["Today, I’d like to talk about…",["Developing ideas","Conclusion","Introduction","Recommendations"],2],["First of all…",["Conclusion","Developing ideas","Recommendations","Introduction"],1],["I would recommend…",["Recommendations","Introduction","Conclusion","Developing ideas"],0],["To sum up…",["Introduction","Recommendations","Developing ideas","Conclusion"],3],["As you can see…",["Recommendations","Conclusion","Developing ideas","Introduction"],2],["The purpose of this presentation is to…",["Conclusion","Introduction","Developing ideas","Recommendations"],1],["One possible solution would be…",["Developing ideas","Conclusion","Recommendations","Introduction"],2],["Thank you for your attention.",["Introduction","Developing ideas","Recommendations","Conclusion"],3]]);
+add(5,"Plan: How can companies become more efficient?","Make notes for the 5 points. Present in 2–3 minutes.","w",[["1. The importance of teamwork",""],["2. The role of technology in the workplace",""],["3. Effective time management",""],["4. Employee satisfaction",""],["5. Your recommendations for improvement",""]],'<div class="qb" style="margin:0 0 12px">'+tmr(180)+'</div>');
+var Q=["Describe a challenge you faced at work this semester. How did you handle it?","Which lesson was the most useful for your job, and why?","How important is teamwork in your company? Give an example.","Should companies offer the right to disconnect? Why?","What are the advantages and disadvantages of going paperless?","How do you usually prioritize your tasks? Give an example.","A customer is unhappy. What would you say and do?","How has technology changed the way you work?"];
+add(6,"Answer spontaneously","Speak for 30–60 seconds. Give examples and explain your opinion.","c",[],'<div class="qc" id="qc">Click “New question” to start.</div><div class="qb"><button onclick="nq()">New question</button> '+tmr(60)+'<span id="qn"></span></div>');
+var TB="bug release server cloud database feature update password";
+add(7,"Tech vocabulary","Complete with the right word from the box.","f",[["The team fixed a ___ that crashed the app.","bug"],["The ___ was down for two hours, so nobody could log in.","server"],["We store customer data in the ___ so we can access it anywhere.","cloud"],["Please change your ___ every three months for security.","password"],["The new ___ lets users share files with one click.","feature"],["We will ___ the new version on Friday night.","release"],["Every customer record is saved in the ___.","database"],["The system needs an ___ to fix the security problems.","update"]],bank(TB));
+add(7,"Passive voice in tech","Write the verb in the passive.","f",[["The software ___ every week.","is updated","update"],["The bug ___ yesterday by the support team.","was fixed","fix"],["A new feature ___ next month.","will be released;’ll be released;'ll be released","release"],["All user data ___ in the cloud.","is stored","store"],["The server ___ right now.","is being checked","check"],["Your ticket ___ yesterday.","was closed","close"]]);
+add(7,"Talk like an IT professional","Which is the best sentence for each situation?","s",[["The system is down and your manager asks what is happening.",["Everything is broken.","It’s not my fault.","I’m afraid the system is down. We’re working on a solution and I’ll keep you updated."],2],["A client asks if a new feature will be ready next week.",["I’ll get back to you after I talk to the developers.","Yes, of course. No problem.","I don’t know."],0],["You explain a bug to a non-technical colleague.",["The API returns a 500 error.","Some users can’t log in because of an error in the system. We’re fixing it.","It’s a very complex problem."],1],["You want a teammate to review your code.",["Could you take a look at this when you have a moment?","Check my code now.","Review it or I will be late."],0],["In the daily stand-up, you report your progress.",["Nothing new.","I worked a lot.","Yesterday I fixed the login bug. Today I’m going to test the new feature."],2]]);
+add(7,"Write like you do at work","Write in English. Then compare with the suggested answer.","w",[["Email to a client: apologise for a server outage and say when it will be fixed.","Dear Ms Lima, I apologise for the inconvenience caused by the server outage this morning. Our team is working on it and the system will be back by 3 p.m. I’ll keep you updated. Kind regards."],["Explain your job to someone who doesn’t work in technology (3–4 sentences).","I work in technology. I help my company build and improve software. For example, I fix problems and create new features for our users. My goal is to make the systems easy and safe to use."],["Status update for your team: what is done, in progress and next?","I have finished the login page. I’m working on the payment feature now. Next week we are going to test everything, and the new version will be released on Friday."],["Pitch a new tool for your team (3 sentences): problem, solution, benefit.","We waste a lot of time on manual reports. One possible solution would be an automatic dashboard. This would help because we could make decisions faster."]]);
+add(8,"You are the consultant!","The company has: poor communication between departments · low employee satisfaction · outdated software · too many paper documents · several customer complaints. Present a plan with at least five recommendations.","w",[["Recommendation 1",""],["Recommendation 2",""],["Recommendation 3",""],["Recommendation 4",""],["Recommendation 5",""]],'<div class="qb" style="margin:0 0 12px">'+tmr(180)+'</div>','<div class="ck"><label><input type="checkbox"> I identified the main problems</label><label><input type="checkbox"> I suggested practical solutions</label><label><input type="checkbox"> I explained the expected benefits</label><label><input type="checkbox"> I used vocabulary and expressions from this semester</label></div>');
+var IB=' <span class="ib"><button class="ic" onclick="ci(this)">Check</button><button class="ic s" onclick="si(this)">Show</button></span> <span class="a"></span></div></li>';
+function R(s){var h=s.x,n=0;
+ if(s.it.length){h+="<ol>";s.it.forEach(function(e,j){n=j+1;
+  if(s.k=="f"){var p=e[0].split("___");h+='<li><span class="n">'+n+'</span><div>'+p[0]+'<input data-a="'+e[1]+'" style="width:'+Math.max(8,e[1].split(";")[0].length+3)+'ch" autocomplete="off" autocapitalize="off" spellcheck="false">'+p[1]+(e[2]?' <span class="h">'+e[2]+'</span>':'')+IB}
+  else if(s.k=="s"){var o=e[1].map(function(x,i){return '<option value="'+i+'">'+x+'</option>'}).join(""),se='<select data-a="'+e[2]+'"><option value="">…</option>'+o+'</select>',p=e[0].split("___");h+='<li><span class="n">'+n+'</span><div>'+(p.length>1?p[0]+se+p[1]:e[0]+" "+se)+IB}
+  else h+='<li class="w"><span class="n">'+n+'</span><div><b>'+e[0]+'</b><textarea rows="3" placeholder="Write your answer…"></textarea>'+(e[1]?'<details><summary>Show suggested answer</summary><p>'+e[1]+'</p></details>':"")+"</div></li>"});h+="</ol>"}
+ if(s.k=="f"||s.k=="s")h+='<div class="act"><button onclick="chk(this)">Check</button><button class="s" onclick="rev(this)">Show answers</button><button class="s" onclick="rst(this)">Reset</button><span class="sc"></span></div>';
+ return h+s.y}
+S.forEach(function(s,i){var e=document.createElement("section"),q=P[s.p],h="";e.className="slide";
+ if(s.p<0){h='<div class="body"><span class="logo">Elevé</span><h1>Semester Review</h1><p class="use">Aldenor Neto · Business English B1 · July – December 2026</p><div class="box">Work through each part carefully. Whenever possible, write complete answers, use examples and explain your ideas in English. Final goal: communicate confidently in professional situations.</div><div class="tiles">';
+  P.forEach(function(x,k){h+='<button class="tile" style="--c:'+x[2]+';--d:'+x[3]+';--t:'+x[4]+'" onclick="jump('+k+')">'+x[5]+' · '+x[0]+'<small>'+x[1]+"</small></button>"});h+="</div></div>"}
+ else h='<div class="top" style="background:'+q[2]+";color:"+q[4]+'"><span class="tag">Part '+q[5]+" · "+q[0]+'</span><span class="pill">'+q[1]+'</span></div><div class="body"><h2>'+s.t+'</h2><p class="use">'+s.i+"</p>"+R(s)+"</div>";
+ e.innerHTML=h;app.appendChild(e)});
+var sl=app.children;
+function show(n){cur=n;var s=S[n],q=P[s.p]||P[0];for(var i=0;i<sl.length;i++)sl[i].classList.toggle("on",i===n);sl[n].scrollTop=0;
+ document.body.style.setProperty("--c",q[2]);document.body.style.setProperty("--d",q[3]);
+ document.getElementById("pg").style.width=(n/(S.length-1)*100)+"%";upd();
+ document.getElementById("pv").disabled=n===0;document.getElementById("nx").disabled=n===S.length-1}
+function upd(){document.getElementById("ct").textContent=(cur+1)+" / "+S.length+" · "+Object.keys(done).length+" activities checked"}
+function jump(p){for(var n=0;n<S.length;n++)if(S[n].p===p){show(n);return}}
+function norm(s){return s.toLowerCase().replace(/'/g,"’").replace(/\s+/g," ").trim().replace(/[.,;]+$/,"")}
+function chk(b){var s=b.closest("section"),n=0,t=0;s.querySelectorAll("[data-a]").forEach(function(e){t++;var ok=e.tagName=="SELECT"?e.value===e.dataset.a:e.dataset.a.split(";").map(norm).indexOf(norm(e.value))>-1;e.classList.remove("ok","bad");e.classList.add(ok?"ok":"bad");if(ok)n++});s.querySelector(".sc").textContent=n+" / "+t;done[cur]=1;upd()}
+function rev(b){b.closest("section").querySelectorAll("[data-a]").forEach(function(e){var a=e.closest("li").querySelector(".a");if(e.tagName=="SELECT"){e.value=e.dataset.a;e.classList.remove("bad");e.classList.add("ok")}else a.textContent="→ "+e.dataset.a.split(";")[0]})}
+function rst(b){var s=b.closest("section");s.querySelectorAll("[data-a]").forEach(function(e){e.value="";e.classList.remove("ok","bad")});s.querySelectorAll(".a").forEach(function(a){a.textContent=""});s.querySelector(".sc").textContent=""}
+function ci(b){var li=b.closest("li"),e=li.querySelector("[data-a]"),ok=e.tagName=="SELECT"?e.value===e.dataset.a:e.dataset.a.split(";").map(norm).indexOf(norm(e.value))>-1;e.classList.remove("ok","bad");e.classList.add(ok?"ok":"bad");li.querySelector(".a").textContent=ok?"✓":"";done[cur]=1;upd()}
+function si(b){var li=b.closest("li"),e=li.querySelector("[data-a]");if(e.tagName=="SELECT"){e.value=e.dataset.a;e.classList.remove("bad");e.classList.add("ok");li.querySelector(".a").textContent=""}else{e.classList.remove("ok","bad");li.querySelector(".a").textContent="→ "+e.dataset.a.split(";")[0]}}
+function fm(e){var s=Math.max(e._r,0);e.textContent=Math.floor(s/60)+":"+("0"+s%60).slice(-2)}
+function tm(b){var e=b.parentNode.querySelector(".tm");if(e._i){clearInterval(e._i);e._i=0;b.textContent="Resume";return}
+ if(e._r==null||e._r<=0)e._r=+e.dataset.s;b.textContent="Pause";
+ e._i=setInterval(function(){e._r--;fm(e);if(e._r<=0){clearInterval(e._i);e._i=0;b.textContent="Restart"}},1000)}
+var qi=-1,qo=Q.map(function(_,i){return i}).sort(function(){return Math.random()-.5});
+function nq(){qi=(qi+1)%qo.length;document.getElementById("qc").textContent=Q[qo[qi]];document.getElementById("qn").textContent=" Question "+(qi+1)+" of "+Q.length}
+document.getElementById("pv").onclick=function(){show(cur-1)};
+document.getElementById("nx").onclick=function(){show(cur+1)};
+document.addEventListener("keydown",function(e){var t=e.target.tagName;if(t=="INPUT"||t=="TEXTAREA"||t=="SELECT"){if(e.key=="Enter"&&t=="INPUT"){var b=e.target.closest("li").querySelector(".ic");if(b)b.click()}return}if(e.key=="ArrowRight"&&cur<S.length-1)show(cur+1);if(e.key=="ArrowLeft"&&cur>0)show(cur-1)});
+show(0);
+</script>
+</body>
+</html>
